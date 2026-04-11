@@ -1,5 +1,4 @@
 # Vinilos
----
 
 ## Sobre el Proyecto
 - [Backlog del Producto](Backlog-del-producto)
