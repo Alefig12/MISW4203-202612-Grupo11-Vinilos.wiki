@@ -26,7 +26,7 @@
 
 # Manejo de Actividades (Semana 2)
 
-Se realizará una sesión de planificación donde cada integrante seleccionará la tarea que considere más apta para sus habilidades, para mantener un balance entre los integrantes. De ser necesario y debido al tiempo del Sprint, las subtareas seran asignadas entre los integrantes del equipo para poder cumplir con el alcance esperado en cada iteración.
+Se realizó una sesión de planificación donde cada integrante seleccionó las tareas que consideró más apta para sus habilidades y para mantener un balance en el equipo. Debido al tiempo del Sprint, las subtareas de cada historia del backlog se asignaron entre los integrantes para poder cumplir con el alcance esperado en cada iteración.
 
 <img width="1919" alt="image" src="https://github.com/user-attachments/assets/ce29a99e-2227-4df5-8ddf-60a8a36b8318" />
 
