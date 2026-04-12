@@ -1,0 +1,22 @@
+# Acuerdos de la reunión 
+
+* Franja de trabajo obligatoria de los lunes: lunes 30 de marzo de 2026, 7:00 p. m. (mínimo 1 hora; todos los miembros).
+
+# Reglas del equipo 
+* puntualidad en reuniones
+* cumplimiento de entregas en tiempos establecidos
+* colaboración entre integrantes
+* revisión de avances entre semana
+* respeto y buena comunicación
+
+# Metodología de trabajo del equipo
+
+* Reuniones semanales (lunes 7:00 p. m., jueves 7:00 p.m., sábados 9:00 a. m.)
+* Comunicación virtual por Zoom o Slack
+* Aprobación de cada commit mediante pull request revisado por un compañero.
+
+# Manejo de Actividades 
+
+Se realizará una sesión de planificación donde cada integrante seleccionará la tarea que considere más apta para sus habilidades, para mantener un balance entre los integrantes. De ser necesario y debido al tiempo del Sprint, las subtareas seran asignadas entre los integrantes del equipo para poder cumplir con el alcance esperado en cada iteración.
+
+
