@@ -2,7 +2,7 @@
 
 ## Sobre el Proyecto
 - [Backlog del Producto](Backlog-del-producto)
-- [Prototipo Interfaz](prototipo-interfaz)
+- [Prototipo UI/UX](prototipo-interfaz)
 
 # Iteraciones
 
