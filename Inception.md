@@ -9,6 +9,7 @@
 
 # Acuerdos de la reunión (Semana 1)
 
+* [Acta primera reunión](https://uniandes-my.sharepoint.com/:b:/g/personal/j_cepeday_uniandes_edu_co/IQAdChU-nGloTKa6SyYTieC5AbxY8sjzQJdN_-P_0-L2PGc?e=CLwSps)
 * Franja de trabajo obligatoria de los lunes: lunes 30 de marzo de 2026, 7:00 p. m. (mínimo 1 hora; todos los miembros).
 
 # Reglas del equipo 
