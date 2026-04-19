@@ -3,6 +3,7 @@
 ## Sobre el Proyecto
 - [Backlog del Producto](Backlog-del-producto)
 - [Prototipo UI/UX](prototipo-interfaz)
+- [Gitflow](Flujo-de-trabajo)
 
 # Iteraciones
 
