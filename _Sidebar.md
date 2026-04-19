@@ -9,7 +9,7 @@
 
 ## Inception
 - [Inception](inception)
-- [Retrospectiva](Retrospectiva-Inception)
+- [Retrospectiva](https://uniandes-my.sharepoint.com/:b:/g/personal/mv_hernandezl1_uniandes_edu_co/IQCfeJEQZmnATqBPFSIxK917ASZ1uiyMIoSH9sa2oJ8uU6U?e=O8PGX8)
 
 ## Iteracion 1
 - [Iteracion 1](iteration-1)
