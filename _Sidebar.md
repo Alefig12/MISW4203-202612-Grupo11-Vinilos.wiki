@@ -9,6 +9,7 @@
 
 ## Inception
 - [Inception](inception)
+- [Retrospectiva](Retrospectiva-Inception)
 
 ## Iteracion 1
 - [Iteracion 1](iteration-1)
