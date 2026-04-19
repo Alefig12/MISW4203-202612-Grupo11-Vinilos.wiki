@@ -1,4 +1,4 @@
-## Listado de Historias de Usuario
+## Historias de Usuario
 
 | Id | Nombre       | Resumen | Puntos de Historia |
 |----------------|--------------|-----------------|-----------------|
