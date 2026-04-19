@@ -17,6 +17,7 @@
 - [HU implementadas](Historias-de-usuario-implementadas)
 - [Estrategia de pruebas]
 - [Retrospectiva]
+- [Reunión semanal]
 
 ## Iteracion 2
 - [Iteracion 2](iteration-2)
