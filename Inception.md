@@ -33,9 +33,5 @@ Para acceder al tablero, puede acceder a este [enlace](https://github.com/users/
 
 <img width="1919" alt="image" src="https://github.com/user-attachments/assets/ce29a99e-2227-4df5-8ddf-60a8a36b8318" />
 
-# Retrospectiva
-
-Para acceder al detalle de la restrospectiva para esta iteración, hacer click en este [enlace](https://uniandes-my.sharepoint.com/:b:/g/personal/mv_hernandezl1_uniandes_edu_co/IQCfeJEQZmnATqBPFSIxK917ASZ1uiyMIoSH9sa2oJ8uU6U?e=O8PGX8).
-
 
 
