@@ -4,6 +4,7 @@
 - [Backlog del Producto](Backlog-del-producto)
 - [Prototipo UI/UX](prototipo-interfaz)
 - [Flujo de Trabajo (Gitflow)](Flujo-de-trabajo)
+- [Entregables del Proyecto](https://d3c33hcgiwev3.cloudfront.net/imageAssetProxy.v1/_z5cHQapQHO-XB0GqYBzOA_326fc14b67cf428ca8e475ec2fd1f6f1_Screen-Shot-2021-10-01-at-1.47.50-PM.png?expiry=1776708478821&hmac=UVMEu9OAa1wsImR2phBVGE_tORYtiQJ85T-WhGGtdnY)
 
 # Iteraciones
 
