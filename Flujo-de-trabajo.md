@@ -9,9 +9,6 @@
 
 ## Ramas (GitFlow)
 
-> **Nota:** En el repositorio se usará **main** (o **master**) como rama estable, y **develop** como rama de integración.  
-> Si actualmente su repo usa otros nombres, mantengan la lógica y ajusten el nombre real en GitHub.
-
 | Nombre rama | Propósito |
 |---|---|
 | **main** (o **master**) | Rama estable con el historial oficial de entregas. **No se hace push directo**; solo recibe cambios desde `release/*` (o `hotfix/*`) vía Pull Request. |
