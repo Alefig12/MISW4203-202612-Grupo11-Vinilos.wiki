@@ -11,11 +11,10 @@
 
 | Nombre rama | Propósito |
 |---|---|
-| **main** (o **master**) | Rama estable con el historial oficial de entregas. **No se hace push directo**; solo recibe cambios desde `release/*` (o `hotfix/*`) vía Pull Request. |
+| **main** (o **master**) | Rama estable con el historial oficial de entregas. **No se hace push directo**; solo recibe cambios desde `release/*` vía Pull Request. |
 | **develop** (desarrollo) | Rama de integración del sprint. Aquí se consolidan cambios provenientes de `feature/*` mediante Pull Request (aprobados). |
 | **feature/*** | Rama temporal por historia de usuario o funcionalidad. Nace desde `develop` y vuelve a `develop` por Pull Request. Ej.: `feature/HU01-albums-list`. |
 | **release/*** | Rama temporal de estabilización para una versión/entrega. Nace desde `develop` cuando el sprint está listo para cierre (ajustes menores + pruebas + documentación + APK) y vuelve a `main` por Pull Request. Ej.: `release/v0.1.0`. |
-| **hotfix/*** *(opcional)* | Rama temporal para arreglos críticos sobre `main`. Nace desde `main` y se integra a `main` y a `develop`. |
 
 ---
 
