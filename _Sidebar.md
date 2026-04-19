@@ -12,6 +12,7 @@
 
 ## Iteracion 1
 - [Iteracion 1](iteration-1)
+- [HU implementadas](Historias-de-usuario-implementadas)
 
 ## Iteracion 2
 - [Iteracion 2](iteration-2)
