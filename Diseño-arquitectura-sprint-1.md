@@ -12,7 +12,7 @@
 
 ## Modelo de datos
 
-img width="1679" alt="04_modelo_datos" src="https://github.com/user-attachments/assets/c76a9c6c-6f69-4b63-af60-cb027f022851" />
+<img width="1679" alt="04_modelo_datos" src="https://github.com/user-attachments/assets/c76a9c6c-6f69-4b63-af60-cb027f022851" />
 
 ## Modelo de clases
 
