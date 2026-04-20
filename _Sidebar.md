@@ -17,7 +17,7 @@
 - [Diseño de Arquitectura](Diseño-arquitectura-sprint-1)
 - [Estrategia de pruebas]()
 - [Retrospectiva]()
-- [Reunión semanal]()
+- [Reunión semanal](reunion-semanal)
 
 ## Sprint 2
 - [HU implementadas](Historias-de-usuario-implementadas-sprint-2)
