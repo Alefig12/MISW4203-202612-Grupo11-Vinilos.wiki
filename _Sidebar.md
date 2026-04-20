@@ -23,4 +23,4 @@
 - [Sprint 2](iteration-2)
 
 ## Sprint 3
-- [Sprint 1](iteration-3)
+- [Sprint 3](iteration-3)
