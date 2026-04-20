@@ -15,7 +15,7 @@
 ## Sprint 1
 - [HU implementadas](Historias-de-usuario-implementadas-sprint-1)
 - [Diseño de Arquitectura](Diseño-arquitectura-sprint-1)
-- [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/j_cepeday_uniandes_edu_co/IQCovXt6xUH8TrwNSK4q8yr2AchaxLhtJ50LD10SVFozuFg?e=D30B2d)
+- [Estrategia de pruebas]()
 - [Retrospectiva]()
 - [Reunión semanal](reunion-semanal)
 
