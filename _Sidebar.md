@@ -24,11 +24,11 @@
 - [Diseño de Arquitectura](Diseño-arquitectura-sprint-2)
 - [Estrategia de pruebas]()
 - [Retrospectiva]()
-- [Reunión semanal]()
+- [Reunión semanal](reunion-semanal-sprint-2)
 
 ## Sprint 3
 - [HU implementadas](Historias-de-usuario-implementadas-sprint-3)
 - [Diseño de Arquitectura](Diseño-arquitectura-sprint-3)
 - [Estrategia de pruebas]()
 - [Retrospectiva]()
-- [Reunión semanal]()
+- [Reunión semanal](reunion-semanal-sprint-3)
