@@ -13,14 +13,22 @@
 - [Retrospectiva](https://uniandes-my.sharepoint.com/:b:/g/personal/mv_hernandezl1_uniandes_edu_co/IQCfeJEQZmnATqBPFSIxK917ASZ1uiyMIoSH9sa2oJ8uU6U?e=O8PGX8)
 
 ## Sprint 1
-- [Sprint 1](iteration-1)
 - [HU implementadas](Historias-de-usuario-implementadas)
-- [Estrategia de pruebas]
-- [Retrospectiva]
-- [Reunión semanal]
+- [Diseño de Arquitectura](Diseño-arquitectura-sprint-1)
+- [Estrategia de pruebas]()
+- [Retrospectiva]()
+- [Reunión semanal]()
 
 ## Sprint 2
-- [Sprint 2](iteration-2)
+- [HU implementadas](Historias-de-usuario-implementadas-sprint-2)
+- [Diseño de Arquitectura](Diseño-arquitectura-sprint-2)
+- [Estrategia de pruebas]()
+- [Retrospectiva]()
+- [Reunión semanal]()
 
 ## Sprint 3
-- [Sprint 3](iteration-3)
+- [HU implementadas](Historias-de-usuario-implementadas-sprint-3)
+- [Diseño de Arquitectura](Diseño-arquitectura-sprint-3)
+- [Estrategia de pruebas]()
+- [Retrospectiva]()
+- [Reunión semanal]()
