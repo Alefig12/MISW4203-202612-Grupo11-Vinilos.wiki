@@ -13,14 +13,14 @@
 - [Retrospectiva](https://uniandes-my.sharepoint.com/:b:/g/personal/mv_hernandezl1_uniandes_edu_co/IQCfeJEQZmnATqBPFSIxK917ASZ1uiyMIoSH9sa2oJ8uU6U?e=O8PGX8)
 
 ## Sprint 1
-- [Iteracion 1](iteration-1)
+- [Sprint 1](iteration-1)
 - [HU implementadas](Historias-de-usuario-implementadas)
 - [Estrategia de pruebas]
 - [Retrospectiva]
 - [Reunión semanal]
 
 ## Sprint 2
-- [Iteracion 2](iteration-2)
+- [Sprint 2](iteration-2)
 
 ## Sprint 3
-- [Iteracion 3](iteration-3)
+- [Sprint 1](iteration-3)
