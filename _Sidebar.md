@@ -13,7 +13,7 @@
 - [Retrospectiva](https://uniandes-my.sharepoint.com/:b:/g/personal/mv_hernandezl1_uniandes_edu_co/IQCfeJEQZmnATqBPFSIxK917ASZ1uiyMIoSH9sa2oJ8uU6U?e=O8PGX8)
 
 ## Sprint 1
-- [HU implementadas](Historias-de-usuario-implementadas)
+- [HU implementadas](Historias-de-usuario-implementadas.sprint-1)
 - [Diseño de Arquitectura](Diseño-arquitectura-sprint-1)
 - [Estrategia de pruebas]()
 - [Retrospectiva]()
