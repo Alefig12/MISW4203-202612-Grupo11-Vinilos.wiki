@@ -17,7 +17,12 @@
 - [HU implementadas](Historias-de-usuario-implementadas-sprint-1)
 - [Diseño de Arquitectura](Diseño-arquitectura-sprint-1)
 - [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/j_cepeday_uniandes_edu_co/IQBzzjVeZBRiT7UAA3xQG_JKASmZ-hElO1LiUzihESnuVrM?e=eDis4A)
-- [Resultados Estrategia de pruebas]()
+- [Resultados Estrategia de pruebas](https://github.com/user-attachments/files/27108372/Test.Results.-.Tests_in_.com_example_vinilos_grupo11.html)
+
+
+
+
+
 - [Retrospectiva]()
 - [Reunión semanal](reunion-semanal)
 
