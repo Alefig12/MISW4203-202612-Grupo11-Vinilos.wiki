@@ -21,6 +21,7 @@
      - [Screenshot](https://github.com/user-attachments/assets/84fb3b1f-d7f8-4057-895c-af5e416b5462)
 - [Retrospectiva]()
 - [Reunión semanal](reunion-semanal)
+- [Instalador (.apk)](instalador-apk)
 
 ## Sprint 2
 - [HU implementadas](Historias-de-usuario-implementadas-sprint-2)
