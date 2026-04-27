@@ -8,3 +8,5 @@ Acceder a este [link](https://uniandes-my.sharepoint.com/:b:/g/personal/mv_herna
 # Acta de reunion (Semana 4)
 
 Acceder a este [link](https://uniandes-my.sharepoint.com/:b:/g/personal/j_cepeday_uniandes_edu_co/IQDrxijNqdknSYy2w9GU94oHAdyj940moneZ8utqZMhUr6g?e=64bnrA) para ver el acta.
+
+<img height="624" alt="image" src="https://github.com/user-attachments/assets/8a777e7a-1367-49fe-b485-ab5f71dc4faa" />
