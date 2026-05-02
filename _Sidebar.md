@@ -27,7 +27,7 @@
 - [HU implementadas](Historias-de-usuario-implementadas-sprint-2)
 - [Diseño de Arquitectura](Diseño-arquitectura-sprint-2)
 - [Estrategia de pruebas]()
-- [Retrospectiva]()
+- [Retrospectiva](https://github.com/user-attachments/files/27294752/1_5_2026-Sprint.1.misw4203-2026-12.grupo.11.pdf)
 - [Reunión semanal](reunion-semanal-sprint-2)
 
 ## Sprint 3
