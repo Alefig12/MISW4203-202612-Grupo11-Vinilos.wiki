@@ -20,6 +20,7 @@
 - [Resultados Estrategia de pruebas](https://github.com/user-attachments/files/27108372/Test.Results.-.Tests_in_.com_example_vinilos_grupo11.html)
      - [Screenshot](https://github.com/user-attachments/assets/84fb3b1f-d7f8-4057-895c-af5e416b5462)
 - [Retrospectiva]()
+- [Burn up chart](Burn-up-sprint-1)
 - [Reunión semanal](reunion-semanal)
 - [Instalador (.apk)](instalador-apk)
 
