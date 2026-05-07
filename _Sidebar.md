@@ -19,7 +19,7 @@
 - [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/j_cepeday_uniandes_edu_co/IQBzzjVeZBRiT7UAA3xQG_JKASmZ-hElO1LiUzihESnuVrM?e=eDis4A)
 - [Resultados Estrategia de pruebas](https://github.com/user-attachments/files/27108372/Test.Results.-.Tests_in_.com_example_vinilos_grupo11.html)
      - [Screenshot](https://github.com/user-attachments/assets/84fb3b1f-d7f8-4057-895c-af5e416b5462)
-- [Retrospectiva]()
+- [Retrospectiva](https://uniandes-my.sharepoint.com/:b:/g/personal/j_cepeday_uniandes_edu_co/IQB-tcFe7Q4mQKL2oavDXcgRAU92k9EfirK2Mczwsirg0-A?e=7jucDs)
 - [Burn up chart](Burn-up-sprint-1)
 - [Reunión semanal](reunion-semanal)
 - [Instalador (.apk)](instalador-apk)
@@ -28,7 +28,7 @@
 - [HU implementadas](Historias-de-usuario-implementadas-sprint-2)
 - [Diseño de Arquitectura](Diseño-arquitectura-sprint-2)
 - [Estrategia de pruebas]()
-- [Retrospectiva](https://uniandes-my.sharepoint.com/:b:/g/personal/j_cepeday_uniandes_edu_co/IQB-tcFe7Q4mQKL2oavDXcgRAU92k9EfirK2Mczwsirg0-A?e=7jucDs)
+- [Retrospectiva]()
 - [Reunión semanal](reunion-semanal-sprint-2)
 
 ## Sprint 3
