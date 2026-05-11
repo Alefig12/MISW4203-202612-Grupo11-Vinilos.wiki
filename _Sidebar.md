@@ -30,7 +30,7 @@
 - [Estrategia de pruebas]()
 - [Resultados Estrategia de pruebas](https://github.com/user-attachments/files/27576884/Test.Results.-.Tests_in_.com_example_vinilos_grupo11.-.entrega.sprint.2.html)
      - [Screenshot](https://github.com/user-attachments/assets/8c5eb517-bda3-47dd-8709-b9319d675f3f)
-- [Micro optimizaciones](micro-optimizaciones)
+- [Micro optimizaciones](Micro-optimizaciones)
 - [Reporte del perfilamiento](Reporte-del-perfilamiento)
 - [Retrospectiva]()
 - [Reunión semanal](reunion-semanal-sprint-2)
