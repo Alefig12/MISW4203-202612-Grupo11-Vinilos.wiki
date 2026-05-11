@@ -28,6 +28,7 @@
 - [HU implementadas](Historias-de-usuario-implementadas-sprint-2)
 - [Diseño de Arquitectura](Diseño-arquitectura-sprint-2)
 - [Estrategia de pruebas]()
+     - [Screenshot 2](https://github.com/user-attachments/assets/8c5eb517-bda3-47dd-8709-b9319d675f3f)
 - [Retrospectiva]()
 - [Reunión semanal](reunion-semanal-sprint-2)
 
