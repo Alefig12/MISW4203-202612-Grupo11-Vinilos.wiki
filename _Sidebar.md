@@ -27,7 +27,7 @@
 ## Sprint 2
 - [HU implementadas](Historias-de-usuario-implementadas-sprint-2)
 - [Diseño de Arquitectura](Diseño-arquitectura-sprint-2)
-- [Estrategia de pruebas]()
+- [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/j_cepeday_uniandes_edu_co/IQDFN_gxwCxORpRHMO3IISi0AdurNe4a5e5KgYQy1tIQYmU?e=y7FL7L)
 - [Resultados Estrategia de pruebas](https://github.com/user-attachments/files/27576884/Test.Results.-.Tests_in_.com_example_vinilos_grupo11.-.entrega.sprint.2.html)
      - [Screenshot](https://github.com/user-attachments/assets/8c5eb517-bda3-47dd-8709-b9319d675f3f)
 - [Micro optimizaciones](Micro-optimizaciones)
