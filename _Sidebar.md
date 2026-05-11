@@ -28,7 +28,7 @@
 - [HU implementadas](Historias-de-usuario-implementadas-sprint-2)
 - [Diseño de Arquitectura](Diseño-arquitectura-sprint-2)
 - [Estrategia de pruebas]()
-- [Resultados Estrategia de pruebas](https://github.com/user-attachments/files/27576847/Test.Results.-.Tests_in_.com_example_vinilos_grupo11.1.html)
+- [Resultados Estrategia de pruebas](https://github.com/user-attachments/files/27576884/Test.Results.-.Tests_in_.com_example_vinilos_grupo11.-.entrega.sprint.2.html)
      - [Screenshot](https://github.com/user-attachments/assets/8c5eb517-bda3-47dd-8709-b9319d675f3f)
 - [Retrospectiva]()
 - [Reunión semanal](reunion-semanal-sprint-2)
