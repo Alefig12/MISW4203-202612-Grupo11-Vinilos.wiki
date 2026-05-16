@@ -33,6 +33,7 @@
 - [Micro optimizaciones](Micro-optimizaciones)
 - [Reporte del perfilamiento](Reporte-del-perfilamiento)
 - [Retrospectiva]()
+- [Burn up chart](Burn-up-sprint-2)
 - [Reunión semanal](reunion-semanal-sprint-2)
 - [Instalador (.apk)](instalador-apk-Sprint-2)
 
