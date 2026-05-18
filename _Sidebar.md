@@ -32,7 +32,7 @@
      - [Screenshot](https://github.com/user-attachments/assets/8c5eb517-bda3-47dd-8709-b9319d675f3f)
 - [Micro optimizaciones](Micro-optimizaciones)
 - [Reporte del perfilamiento](Reporte-del-perfilamiento)
-- [Retrospectiva]()
+- [Retrospectiva](https://github.com/user-attachments/files/27939209/Retrospectiva.Sprint.2.grupo.11.pdf)
 - [Burn up chart](Burn-up-sprint-2)
 - [Reunión semanal](reunion-semanal-sprint-2)
 - [Instalador (.apk)](instalador-apk-Sprint-2)
