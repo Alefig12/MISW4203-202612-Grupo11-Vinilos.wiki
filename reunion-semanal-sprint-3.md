@@ -6,5 +6,8 @@ Acceder a este [link](https://uniandes-my.sharepoint.com/:b:/g/personal/j_cepeda
 
 # Acta de reunion (Semana 8)
 
-Acceder a este [link]() para ver el acta.
+Acceder a este [link](https://uniandes-my.sharepoint.com/:b:/g/personal/j_cepeday_uniandes_edu_co/IQCUkL9DtuMMRalUlSGXGm-2Ab4CvvMZVljrKx6X2JR0eac?e=5cxVfV) para ver el acta.
+
+<img width="637" alt="image" src="https://github.com/user-attachments/assets/b1189a66-f8af-4888-978e-e685cdfbdb27" />
+
 
