@@ -4,10 +4,12 @@
 
 ## Diagrama de componentes
 
+<img width="1985" alt="02_componentes_3" src="https://github.com/user-attachments/assets/a99be0d6-c094-40e3-93d5-e0f151a30391" />
 
 
 ## Diagrama de paquetes
 
+<img width="2808" alt="03_paquetes_1" src="https://github.com/user-attachments/assets/2c9aff33-e94d-4c02-a0d3-1925b1776442" />
 
 
 ## Modelo de datos
