@@ -43,6 +43,8 @@
 - [Estrategia de pruebas]()
 - [Resultados Estrategia de pruebas]()
      - [Screenshot]()
+- [Reporte del perfilamiento](Reporte-del-perfilamiento-Sprint-3)
+- [Reporte del accesibilidad](Reporte-de-accesibilidad-Sprint-3)
 - [Burn up chart](Burn-up-sprint-3)
 - [Reunión semanal](reunion-semanal-sprint-3)
 - [Instalador (.apk)](instalador-apk-Sprint-3)
