@@ -43,6 +43,7 @@
 - [Estrategia de pruebas]()
 - [Resultados Estrategia de pruebas]()
      - [Screenshot]()
+- [Micro optimizaciones](Micro-optimizaciones-Sprint-3)
 - [Reporte del perfilamiento](Reporte-del-perfilamiento-Sprint-3)
 - [Reporte del accesibilidad](Reporte-de-accesibilidad-Sprint-3)
 - [Burn up chart](Burn-up-sprint-3)
