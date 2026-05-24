@@ -40,7 +40,7 @@
 ## Sprint 3
 - [HU implementadas](Historias-de-usuario-implementadas-sprint-3)
 - [Diseño de Arquitectura](Diseño-arquitectura-sprint-3)
-- [Estrategia de pruebas]()
+- [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/j_cepeday_uniandes_edu_co/IQDMXRz4jdHeQI0ZySsrlN-RAXaUbfQvCYmQdhpFiNaxD6A?e=2SJBy3)
 - [Resultados Estrategia de pruebas](https://github.com/user-attachments/files/28184383/Test.Results.-.Tests_in_.com_example_vinilos_grupo11.-.entrega.sprint.3.html)
      - [Screenshot](https://github.com/user-attachments/assets/21cbcd2f-f07e-46ea-b9cc-f0fe7e342e52)
 - [Micro optimizaciones](Micro-optimizaciones-Sprint-3)
